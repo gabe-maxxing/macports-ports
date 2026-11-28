@@ -1,6 +1,6 @@
 # Media inventory
 
-Reviewed 3 public branch tip(s) for the Corvus asset library. The scanned Markdown, HTML, JavaScript, TypeScript, CSS and JSON files contain no media references to replace.
+Reviewed 3 public branch tips for the Corvus asset library. The scanned Markdown, HTML, JavaScript, TypeScript, CSS and JSON files contain no media references to replace.
 
 The following package inputs are mirrored by the host. Port builds still use the files in this repository.
 
@@ -27,4 +27,4 @@ The following package inputs are mirrored by the host. Port builds still use the
 - `sysutils/clamav-server/files/ClamavScanIt.workflow/Contents/QuickLook/Preview.png`
 - `sysutils/clamav-server/files/ClamavScanIt.workflow/Contents/QuickLook/Thumbnail.png`
 
-[Cross-repository asset plan](https://github.com/Corvus-gent/loading-website/blob/assets/serve-from-corvus-gent/audit/assets-plan.json)
+[Cross-repository asset plan](https://github.com/Corvus-gent/loading-website/blob/9e93e19b473a6d32f8de913cccc1ad1566f0fae7/audit/assets-plan.json)
